@@ -1,0 +1,44 @@
+{
+  "enabled": false,
+  "startsAt": "2026-12-05T00:00:00+03:00",
+  "endsAt": "2026-12-26T00:00:00+03:00",
+  "drawAt": "",
+  "awardsPeriod": "",
+  "timeZone": "Europe/Moscow",
+  "rulesUrl": "",
+  "rulesVersion": "",
+  "consentUrl": "",
+  "consentVersion": "",
+  "privacyUrl": "https://astrovolga.ru/upload/medialibrary/86b/bzomnwfohjp5w7qe4ob6o2xubyf0gc7t.pdf",
+  "osagoUrl": "/#cities",
+  "telegramUrl": "https://t.me/astro_volga_zo",
+  "maxUrl": "https://max.ru/channel_astrovolga_zo",
+  "metrikaId": null,
+  "prizes": [
+    {
+      "name": "Инверторный генератор",
+      "quantity": 1,
+      "description": "Резервный источник питания.",
+      "image": "/assets/images/new-year-generator-art.webp",
+      "main": true
+    },
+    {
+      "name": "Полис ОСАГО",
+      "quantity": 10,
+      "description": "Страховой полис Астро-Волги для автомобиля.",
+      "image": "/assets/images/new-year-osago-art.webp"
+    },
+    {
+      "name": "Аварийный набор",
+      "quantity": 5,
+      "description": "Автомобильный набор на случай непредвиденной ситуации в дороге.",
+      "image": "/assets/images/new-year-emergency-kit-art.webp"
+    },
+    {
+      "name": "Пусковое устройство",
+      "quantity": 5,
+      "description": "Устройство для запуска двигателя со встроенным компрессором.",
+      "image": "/assets/images/new-year-jump-starter-art.webp"
+    }
+  ]
+}

@@ -8,6 +8,7 @@ import rateLimit from 'express-rate-limit';
 import session from 'express-session';
 import helmet from 'helmet';
 import { createAdminRouter } from './admin-routes.js';
+import { createNewYearRouter, exportNewYearTickets } from './new-year-routes.js';
 import {
   callbackStatuses,
   isUuid,
@@ -413,6 +414,9 @@ export const createApp = ({ pool, config }) => {
     }
   });
 
+  app.use('/api/promotion/new-year', createNewYearRouter({ pool, campaign: config.newYearPromotion, requireCsrf, getCsrfToken }));
+  app.get('/api/admin/promotion/new-year/tickets.csv', requireAdmin, exportNewYearTickets(pool));
+
   app.use('/api/admin', createAdminRouter({
     pool,
     loginLimiter,
@@ -432,6 +436,13 @@ export const createApp = ({ pool, config }) => {
   });
   app.use('/agent', express.static(join(projectRoot, 'agent'), { dotfiles: 'deny', maxAge: production ? '1h' : 0 }));
   app.use('/admin', express.static(join(projectRoot, 'admin'), { dotfiles: 'deny', maxAge: production ? '1h' : 0 }));
+  app.use('/new-year', express.static(join(projectRoot, 'new-year'), {
+    dotfiles: 'deny',
+    maxAge: production ? '1h' : 0,
+    setHeaders: (response, path) => {
+      if (path.endsWith('.html') && !config.newYearPromotion?.enabled) response.set('X-Robots-Tag', 'noindex');
+    }
+  }));
   app.get(['/styles.css', '/script.js', '/yandex-metrika.js'], (request, response) => {
     response.sendFile(join(projectRoot, request.path.slice(1)));
   });

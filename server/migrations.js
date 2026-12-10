@@ -11,7 +11,9 @@ export const runMigrations = async (pool) => {
     '002_callback_workflow.sql',
     '003_agent_directory.sql',
     '004_admin_panel.sql',
-    '005_agent_phones.sql'
+    '005_agent_phones.sql',
+    '006_new_year_promotion.sql',
+    '007_new_year_unique_plate.sql'
   ];
   const client = await pool.connect();
   try {
