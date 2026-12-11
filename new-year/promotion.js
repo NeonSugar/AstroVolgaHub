@@ -168,7 +168,13 @@ import { formatPlateInput, normalizePlate, PLATE_ERROR } from './plate-format.js
     tag.async = true;
     tag.src = `https://mc.yandex.ru/metrika/tag.js?id=${id}`;
     document.head.append(tag);
-    window.ym(id, 'init', { webvisor: false, clickmap: false, trackLinks: false, url: `${location.origin}${location.pathname}` });
+    window.ym(id, 'init', {
+      webvisor: false,
+      clickmap: false,
+      trackLinks: false,
+      disableYtm: true,
+      url: `${location.origin}${location.pathname}`
+    });
   }
 
   function reachGoal(name, params) {

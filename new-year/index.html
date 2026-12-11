@@ -9,7 +9,7 @@
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="promotion.css?v=20261210-2">
-  <script type="module" src="promotion.js?v=20261210-2"></script>
+  <script type="module" src="promotion.js?v=20261211-1"></script>
 </head>
 <body class="new-year">
   <a class="skip-link" href="#promotion">Перейти к акции</a>
@@ -89,7 +89,7 @@
           <div class="promotion-ticket-art" aria-hidden="true"><span></span><span></span></div>
           <button type="button" class="promotion-aside-link" data-lookup>Мои билеты</button>
         </div>
-        <div class="promotion-quiz" data-quiz>
+        <div class="promotion-quiz ym-hide-content" data-quiz>
           <noscript><p>Включите JavaScript, чтобы пройти регистрацию.</p></noscript>
           <p class="promotion-notice" data-campaign-status role="status">Проверяем сроки регистрации…</p>
           <div data-progress>
@@ -127,16 +127,16 @@
             </div>
           </section>
 
-          <form class="promotion-step promotion-form" data-step="3" data-words hidden>
+          <form class="promotion-step promotion-form ym-disable-submit" data-step="3" data-words hidden>
             <h3 tabindex="-1">Введите секретные слова</h3>
             <p>Чтобы продолжить, достаточно одного правильного слова.</p>
             <div class="promotion-field">
               <div><label for="telegram-word">Слово из Telegram</label><a data-channel="telegram" target="_blank" rel="noopener noreferrer" href="https://t.me/astro_volga_zo">Открыть Telegram</a></div>
-              <input id="telegram-word" name="telegram" maxlength="80" autocomplete="off" spellcheck="false">
+              <input id="telegram-word" class="ym-disable-keys" name="telegram" maxlength="80" autocomplete="off" spellcheck="false">
             </div>
             <div class="promotion-field">
               <div><label for="max-word">Слово из MAX</label><a data-channel="max" target="_blank" rel="noopener noreferrer" href="https://max.ru/channel_astrovolga_zo">Открыть MAX</a></div>
-              <input id="max-word" name="max" maxlength="80" autocomplete="off" spellcheck="false">
+              <input id="max-word" class="ym-disable-keys" name="max" maxlength="80" autocomplete="off" spellcheck="false">
             </div>
             <p class="promotion-feedback" data-word-hint role="status" hidden></p>
             <div class="promotion-actions promotion-step-actions">
@@ -146,15 +146,15 @@
             </div>
           </form>
 
-          <form class="promotion-step promotion-form" data-step="4" data-registration hidden>
+          <form class="promotion-step promotion-form ym-disable-submit" data-step="4" data-registration hidden>
             <h3 tabindex="-1">Остался последний шаг</h3>
             <p data-ticket-intent>Заполните контактные данные, чтобы зарегистрировать билеты.</p>
-            <div class="promotion-field"><label for="participant-name">Имя</label><input id="participant-name" name="name" autocomplete="given-name" minlength="2" maxlength="80" required></div>
-            <div class="promotion-field"><label for="participant-phone">Контактный телефон</label><input id="participant-phone" name="phone" type="tel" autocomplete="tel" maxlength="24" placeholder="+7 (___) ___-__-__" required></div>
+            <div class="promotion-field"><label for="participant-name">Имя</label><input id="participant-name" class="ym-disable-keys" name="name" autocomplete="given-name" minlength="2" maxlength="80" required></div>
+            <div class="promotion-field"><label for="participant-phone">Контактный телефон</label><input id="participant-phone" class="ym-disable-keys" name="phone" type="tel" autocomplete="tel" maxlength="24" placeholder="+7 (___) ___-__-__" required></div>
             <div class="promotion-field">
               <label for="participant-plate">Госномер автомобиля</label>
               <div class="promotion-plate">
-                <input id="participant-plate" name="plate" maxlength="32" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="А123АА 185" aria-describedby="plate-hint plate-error" required>
+                <input id="participant-plate" class="ym-disable-keys" name="plate" maxlength="32" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="А123АА 185" aria-describedby="plate-hint plate-error" required>
                 <span class="promotion-plate-country" aria-hidden="true">RUS</span>
               </div>
               <small id="plate-hint" class="promotion-plate-hint">Российский номер с кодом региона из 2 или 3 цифр.</small>
@@ -170,10 +170,10 @@
             </div>
           </form>
 
-          <form class="promotion-step promotion-form" data-step="lookup" data-lookup-form hidden>
+          <form class="promotion-step promotion-form ym-disable-submit" data-step="lookup" data-lookup-form hidden>
             <h3 tabindex="-1">Мои билеты</h3>
             <p>Введите код восстановления, который вы сохранили после регистрации.</p>
-            <div class="promotion-field"><label for="recovery-code">Код восстановления</label><input id="recovery-code" name="code" autocomplete="off" spellcheck="false" maxlength="50" required></div>
+            <div class="promotion-field"><label for="recovery-code">Код восстановления</label><input id="recovery-code" class="ym-disable-keys" name="code" autocomplete="off" spellcheck="false" maxlength="50" required></div>
             <div class="promotion-actions promotion-step-actions">
               <button class="button promotion-button-secondary" type="button" data-back="1">Назад</button>
               <button class="button button-primary" type="submit">Показать билеты</button>
@@ -189,10 +189,10 @@
               <code data-recovery-code></code>
               <button type="button" class="promotion-text-link" data-copy>Скопировать номера и код</button>
             </div>
-            <form class="promotion-form promotion-add" data-add-form hidden>
+            <form class="promotion-form promotion-add ym-disable-submit" data-add-form hidden>
               <div class="promotion-field">
                 <div><label for="second-word" data-second-label>Секретное слово второго канала</label><a data-second-link target="_blank" rel="noopener noreferrer">Открыть канал</a></div>
-                <input id="second-word" name="word" autocomplete="off" spellcheck="false" maxlength="80" required>
+                <input id="second-word" class="ym-disable-keys" name="word" autocomplete="off" spellcheck="false" maxlength="80" required>
               </div>
               <button class="button promotion-button-secondary" type="submit">Получить второй билет</button>
             </form>
