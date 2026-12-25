@@ -13,7 +13,6 @@
 .promotion-header { background: #fff; border-bottom: 1px solid #deebf4; }
 .promotion-nav { display: flex; align-items: center; gap: clamp(18px, 3vw, 42px); font-size: 14px; font-weight: 600; }
 .promotion-nav a:hover { color: var(--blue); }
-.promotion-header .header-phone { margin-left: clamp(8px, 3.2vw, 50px); }
 
 .promotion-hero { position: relative; overflow: hidden; background: var(--sky); }
 .promotion-hero-grid {
