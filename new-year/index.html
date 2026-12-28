@@ -3,41 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Новогодний розыгрыш Астро-Волги для клиентов с полисом ОСАГО 2026 года в Запорожской области.">
-  <meta name="theme-color" content="#edf5fb">
-  <title>Новогодний розыгрыш | Астро-Волга</title>
+  <meta name="description" content="Итоги новогоднего розыгрыша Астро-Волги в Запорожской области. Выигрышные номера билетов, запись эфира и порядок получения призов.">
+  <meta name="theme-color" content="#e8f3fb">
+  <title>Итоги новогоднего розыгрыша | Астро-Волга</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="promotion.css?v=20261210-2">
-  <script type="module" src="promotion.js?v=20261211-1"></script>
+  <link rel="stylesheet" href="results.css?v=4">
+  <script defer src="player.js"></script>
+  <script type="module" src="results.js"></script>
 </head>
-<body class="new-year">
-  <a class="skip-link" href="#promotion">Перейти к акции</a>
+<body class="new-year new-year-results">
+  <a class="skip-link" href="#results">Перейти к итогам</a>
   <header class="site-header promotion-header">
     <div class="container header-inner">
       <a class="brand" href="../index.html" aria-label="Астро-Волга — на главную">
         <img class="brand-logo" src="../assets/logo.svg" alt="Страховая компания Астро-Волга" width="240" height="44">
       </a>
       <nav class="promotion-nav" aria-label="Об акции">
-        <a href="#prizes">Призы</a>
-        <a href="#how">Как участвовать</a>
-        <a href="#questions">Вопросы</a>
+        <a href="#results">Итоги</a>
+        <a href="#broadcast">Запись эфира</a>
+        <a href="#claim">Получение призов</a>
       </nav>
     </div>
   </header>
 
-  <main id="promotion">
-    <section class="promotion-hero" aria-labelledby="promotion-title">
+  <main>
+    <section class="promotion-hero results-hero" aria-labelledby="promotion-title">
       <div class="container promotion-hero-grid">
         <div class="promotion-hero-copy">
           <p class="promotion-kicker">Новогодний розыгрыш в Запорожской области</p>
           <h1 id="promotion-title">Новый год<br> с Астро-Волгой</h1>
-          <p class="promotion-lead">Оформили ОСАГО в Астро-Волге в 2026 году? Участвуйте в розыгрыше и выигрывайте новогодние подарки.</p>
+          <p class="promotion-lead">Розыгрыш состоялся! Спасибо всем участникам за доверие и участие в нашей новогодней акции.</p>
           <div class="promotion-actions">
-            <a class="button button-primary" href="#registration" data-join>Участвовать в розыгрыше <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
-            <a class="promotion-text-link" data-legal="rulesUrl" hidden>Правила акции</a>
+            <a class="button button-primary" href="#results">Смотреть итоги <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+            <a class="promotion-text-link" href="#broadcast">Смотреть запись эфира</a>
           </div>
-          <p class="promotion-hero-note">Участие бесплатное. До двух билетов за подписку на каналы.</p>
         </div>
         <div class="promotion-hero-art" aria-hidden="true">
           <img src="../assets/images/new-year-hero-prizes.webp" width="960" height="960" fetchpriority="high" alt="">
@@ -45,186 +46,151 @@
       </div>
     </section>
 
-    <div class="promotion-facts">
-      <div class="container promotion-facts-inner">
-        <div><span>Условие участия</span><strong>ОСАГО в Астро-Волге в 2026 году</strong></div>
-        <div><span>Регистрация до</span><strong data-date="endsAt">Дата уточняется</strong></div>
-        <div data-draw-date hidden><span>Дата розыгрыша</span><strong data-date="drawAt"></strong></div>
-      </div>
-    </div>
-
-    <section class="promotion-section" id="prizes" aria-labelledby="prizes-title">
+    <section class="promotion-section results-winners" id="results" aria-labelledby="results-title" tabindex="-1">
       <div class="container">
-        <h2 id="prizes-title">Новогодние подарки</h2>
-        <div class="promotion-prize-empty" data-prize-empty>
-          <svg aria-hidden="true" viewBox="0 0 48 48"><rect x="7" y="20" width="34" height="7" rx="1"/><path d="M10 27v15h28V27M24 20v22m0-22H18a5 5 0 1 1 4.7-6.7L24 20Zm0 0h6a5 5 0 1 0-4.7-6.7L24 20Z"/></svg>
-          <p>Призовой фонд объявим перед стартом акции.</p>
+        <div class="results-winners-heading">
+          <h2 id="results-title">Итоги новогоднего розыгрыша</h2>
+          <p>Поздравляем победителей акции «Астро-Волга Новый год!»</p>
         </div>
-        <div class="promotion-prizes" data-prizes hidden></div>
+        <div class="results-prizes">
+          <article class="results-prize results-prize-main">
+            <div class="results-prize-image">
+              <img src="../assets/images/new-year-generator-art.webp" width="760" height="760" loading="lazy" alt="">
+            </div>
+            <div class="results-prize-copy">
+              <div class="results-prize-heading">
+                <h3>Инверторный генератор</h3>
+                <span class="results-prize-crown">Главный приз</span>
+              </div>
+              <div class="results-prize-details">
+                <span class="results-prize-count">1 победитель</span>
+                <ul class="results-tickets" aria-label="Выигрышный билет" role="list">
+                  <li>№ 000269</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article class="results-prize">
+            <div class="results-prize-image">
+              <img src="../assets/images/new-year-emergency-kit-art.webp" width="760" height="695" loading="lazy" alt="">
+            </div>
+            <div class="results-prize-copy">
+              <h3>Аварийные наборы</h3>
+              <div class="results-prize-details">
+                <span class="results-prize-count">5 победителей</span>
+                <ul class="results-tickets" aria-label="Выигрышные билеты" role="list">
+                  <li>№ 000124</li><li>№ 000218</li><li>№ 000029</li><li>№ 000078</li><li>№ 000080</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article class="results-prize">
+            <div class="results-prize-image">
+              <img src="../assets/images/new-year-jump-starter-art.webp" width="760" height="760" loading="lazy" alt="">
+            </div>
+            <div class="results-prize-copy">
+              <h3>Пусковые устройства</h3>
+              <div class="results-prize-details">
+                <span class="results-prize-count">5 победителей</span>
+                <ul class="results-tickets" aria-label="Выигрышные билеты" role="list">
+                  <li>№ 000246</li><li>№ 000174</li><li>№ 000135</li><li>№ 000202</li><li>№ 000286</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article class="results-prize">
+            <div class="results-prize-image">
+              <img src="../assets/images/new-year-osago-art.webp" width="760" height="760" loading="lazy" alt="">
+            </div>
+            <div class="results-prize-copy">
+              <h3>Полисы ОСАГО на 2027 год</h3>
+              <div class="results-prize-details">
+                <span class="results-prize-count">10 победителей</span>
+                <ul class="results-tickets" aria-label="Выигрышные билеты" role="list">
+                  <li>№ 000162</li><li>№ 000315</li><li>№ 000157</li><li>№ 000229</li><li>№ 000307</li>
+                  <li>№ 000130</li><li>№ 000281</li><li>№ 000138</li><li>№ 000291</li><li>№ 000127</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="promotion-section promotion-how" id="how" aria-labelledby="how-title">
-      <div class="container">
-        <h2 id="how-title">Как принять участие</h2>
-        <ol class="promotion-how-steps">
-          <li><span aria-hidden="true">1</span><h3>Оформите ОСАГО</h3><p>Для участия нужен полис Астро-Волги, оформленный в 2026 году.</p></li>
-          <li><span aria-hidden="true">2</span><h3>Подпишитесь</h3><p>Выберите Telegram, MAX или оба канала.</p></li>
-          <li><span aria-hidden="true">3</span><h3>Найдите слова</h3><p>Ищите секретное слово в закреплённой публикации каждого канала.</p></li>
-          <li><span aria-hidden="true">4</span><h3>Получите билеты</h3><p>Заполните короткую форму. За каждый канал выдаётся один билет.</p></li>
-        </ol>
-        <a class="button promotion-button-secondary" href="#registration" data-join>Получить билеты</a>
-      </div>
-    </section>
-
-    <section class="promotion-section promotion-registration" id="registration" aria-labelledby="registration-title">
-      <div class="container promotion-quiz-shell">
-        <div class="promotion-quiz-aside">
-          <h2 id="registration-title">Получите свои билеты</h2>
-          <p>Один канал — один билет. Подпишитесь на оба канала, чтобы получить два билета.</p>
-          <div class="promotion-ticket-art" aria-hidden="true"><span></span><span></span></div>
-          <button type="button" class="promotion-aside-link" data-lookup>Мои билеты</button>
-        </div>
-        <div class="promotion-quiz ym-hide-content" data-quiz>
-          <noscript><p>Включите JavaScript, чтобы пройти регистрацию.</p></noscript>
-          <p class="promotion-notice" data-campaign-status role="status">Проверяем сроки регистрации…</p>
-          <div data-progress>
-            <p class="promotion-progress-label" data-step-label>Шаг 1 из 4</p>
-            <ol class="promotion-progress" aria-label="Шаги регистрации">
-              <li aria-current="step"><span class="promotion-sr">Полис ОСАГО</span></li><li><span class="promotion-sr">Подписка</span></li><li><span class="promotion-sr">Секретные слова</span></li><li><span class="promotion-sr">Контактные данные</span></li>
-            </ol>
+    <div class="container results-panels">
+      <section class="results-panel results-broadcast" id="broadcast" aria-labelledby="broadcast-title">
+        <h2 id="broadcast-title">
+          <span class="results-heading-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>
+          </span>
+          Смотрите, как проходил розыгрыш
+        </h2>
+        <div class="results-player" role="group" aria-label="Запись новогоднего розыгрыша">
+          <video controls playsinline preload="metadata" width="1280" height="720"
+                 poster="../assets/images/new-year-draw-poster.jpg" src="../assets/video/new-year-draw.mp4"
+                 aria-label="Запись новогоднего розыгрыша Астро-Волги">
+            <a href="../assets/video/new-year-draw.mp4">Открыть запись розыгрыша в MP4</a>
+          </video>
+          <div class="player-controls" hidden>
+            <input class="player-seek" type="range" min="0" max="0" step="0.1" value="0" disabled aria-label="Перемотка записи">
+            <div class="player-buttons">
+              <button type="button" class="player-play" aria-label="Воспроизвести">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="when-paused"><path d="M7 4v16l13-8Z"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="when-playing"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+              </button>
+              <button type="button" data-skip="-10" aria-label="Назад на 10 секунд">
+                <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M9 2 5 6l4 4M5 6h10a10 10 0 1 1-10 12"/><text x="14" y="19">10</text></svg>
+              </button>
+              <button type="button" data-skip="10" aria-label="Вперёд на 10 секунд">
+                <svg viewBox="0 0 28 28" aria-hidden="true"><path d="m19 2 4 4-4 4m4-4H13a10 10 0 1 0 10 12"/><text x="14" y="19">10</text></svg>
+              </button>
+              <span class="player-time"><span data-elapsed>0:00</span> / <span data-duration>–:––</span></span>
+              <button type="button" class="player-sound" aria-label="Выключить звук">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 9h4l5-4v14l-5-4H3z"/>
+                  <path class="when-audible" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>
+                  <path class="when-muted" d="m16 9 6 6m0-6-6 6"/>
+                </svg>
+              </button>
+              <input class="player-volume" type="range" min="0" max="1" step="0.01" value="1" aria-label="Громкость">
+              <button type="button" class="player-fullscreen" aria-label="На весь экран">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path class="when-inline" d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>
+                  <path class="when-fullscreen" d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/>
+                </svg>
+              </button>
+            </div>
           </div>
-
-          <section class="promotion-step" data-step="1">
-            <h3 tabindex="-1">Вы оформили полис ОСАГО в Астро-Волге в 2026 году?</h3>
-            <p>Участвовать могут страхователи от 18 лет, которые проживают в Запорожской области или оформили полис в Запорожской области.</p>
-            <div class="promotion-actions promotion-step-actions">
-              <button type="button" class="button button-primary" data-yes disabled>Да, оформил</button>
-              <button type="button" class="button promotion-button-secondary" data-no>Нет</button>
-            </div>
-          </section>
-
-          <section class="promotion-step" data-step="2" hidden>
-            <h3 tabindex="-1">Подпишитесь на наши каналы</h3>
-            <p>Секретные слова ждут вас в закреплённых публикациях. Откройте канал и вернитесь к форме.</p>
-            <div class="promotion-channels">
-              <a data-channel="telegram" target="_blank" rel="noopener noreferrer" href="https://t.me/astro_volga_zo">
-                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21.7 3.4 18.6 20c-.2 1.2-.9 1.5-1.9.9l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-8c.4-.3-.1-.5-.6-.2L6.4 14 1.7 12.5c-1-.3-1-1 .2-1.5l18.3-7c.9-.3 1.7.2 1.5 1.4Z"/></svg>
-                <span><strong>Telegram</strong><small>Подписаться</small></span><b>+1 билет</b>
-              </a>
-              <a data-channel="max" target="_blank" rel="noopener noreferrer" href="https://max.ru/channel_astrovolga_zo">
-                <img src="../assets/max.png" alt="" width="32" height="32">
-                <span><strong>MAX</strong><small>Подписаться</small></span><b>+1 билет</b>
-              </a>
-            </div>
-            <div class="promotion-actions promotion-step-actions">
-              <button class="button promotion-button-secondary" type="button" data-back="1">Назад</button>
-              <button class="button button-primary" type="button" data-next-words>Далее</button>
-            </div>
-          </section>
-
-          <form class="promotion-step promotion-form ym-disable-submit" data-step="3" data-words hidden>
-            <h3 tabindex="-1">Введите секретные слова</h3>
-            <p>Чтобы продолжить, достаточно одного правильного слова.</p>
-            <div class="promotion-field">
-              <div><label for="telegram-word">Слово из Telegram</label><a data-channel="telegram" target="_blank" rel="noopener noreferrer" href="https://t.me/astro_volga_zo">Открыть Telegram</a></div>
-              <input id="telegram-word" class="ym-disable-keys" name="telegram" maxlength="80" autocomplete="off" spellcheck="false">
-            </div>
-            <div class="promotion-field">
-              <div><label for="max-word">Слово из MAX</label><a data-channel="max" target="_blank" rel="noopener noreferrer" href="https://max.ru/channel_astrovolga_zo">Открыть MAX</a></div>
-              <input id="max-word" class="ym-disable-keys" name="max" maxlength="80" autocomplete="off" spellcheck="false">
-            </div>
-            <p class="promotion-feedback" data-word-hint role="status" hidden></p>
-            <div class="promotion-actions promotion-step-actions">
-              <button class="button promotion-button-secondary" type="button" data-back="2">Назад</button>
-              <button class="button button-primary" type="submit" data-word-submit>Далее</button>
-              <button class="promotion-text-link" type="button" data-accept-one hidden>Продолжить с одним билетом</button>
-            </div>
-          </form>
-
-          <form class="promotion-step promotion-form ym-disable-submit" data-step="4" data-registration hidden>
-            <h3 tabindex="-1">Остался последний шаг</h3>
-            <p data-ticket-intent>Заполните контактные данные, чтобы зарегистрировать билеты.</p>
-            <div class="promotion-field"><label for="participant-name">Имя</label><input id="participant-name" class="ym-disable-keys" name="name" autocomplete="given-name" minlength="2" maxlength="80" required></div>
-            <div class="promotion-field"><label for="participant-phone">Контактный телефон</label><input id="participant-phone" class="ym-disable-keys" name="phone" type="tel" autocomplete="tel" maxlength="24" placeholder="+7 (___) ___-__-__" required></div>
-            <div class="promotion-field">
-              <label for="participant-plate">Госномер автомобиля</label>
-              <div class="promotion-plate">
-                <input id="participant-plate" class="ym-disable-keys" name="plate" maxlength="32" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="А123АА 185" aria-describedby="plate-hint plate-error" required>
-                <span class="promotion-plate-country" aria-hidden="true">RUS</span>
-              </div>
-              <small id="plate-hint" class="promotion-plate-hint">Российский номер с кодом региона из 2 или 3 цифр.</small>
-              <small id="plate-error" class="promotion-plate-error" aria-live="polite" hidden></small>
-            </div>
-            <div class="promotion-checks">
-              <div><input id="accept-rules" type="checkbox" name="rules" required><div><label for="accept-rules">Принимаю правила акции</label> <a data-legal="rulesUrl" hidden>Читать правила</a></div></div>
-              <div><input id="accept-consent" type="checkbox" name="consent" required><div><label for="accept-consent">Даю согласие на обработку персональных данных</label> <a data-legal="consentUrl" hidden>Читать согласие</a></div></div>
-            </div>
-            <div class="promotion-actions promotion-step-actions">
-              <button class="button promotion-button-secondary" type="button" data-back="3">Назад</button>
-              <button class="button button-primary" type="submit">Зарегистрироваться</button>
-            </div>
-          </form>
-
-          <form class="promotion-step promotion-form ym-disable-submit" data-step="lookup" data-lookup-form hidden>
-            <h3 tabindex="-1">Мои билеты</h3>
-            <p>Введите код восстановления, который вы сохранили после регистрации.</p>
-            <div class="promotion-field"><label for="recovery-code">Код восстановления</label><input id="recovery-code" class="ym-disable-keys" name="code" autocomplete="off" spellcheck="false" maxlength="50" required></div>
-            <div class="promotion-actions promotion-step-actions">
-              <button class="button promotion-button-secondary" type="button" data-back="1">Назад</button>
-              <button class="button button-primary" type="submit">Показать билеты</button>
-            </div>
-          </form>
-
-          <section class="promotion-step" data-step="result" hidden>
-            <h3 tabindex="-1" data-result-title>Ваша заявка зарегистрирована</h3>
-            <p>Допуск к розыгрышу подтверждается после проверки условий акции. Результаты опубликуем в Telegram и MAX.</p>
-            <div class="promotion-tickets" data-tickets></div>
-            <div class="promotion-recovery">
-              <p>Сохраните номера билетов и код восстановления. Храните код у себя: по нему можно открыть ваши билеты.</p>
-              <code data-recovery-code></code>
-              <button type="button" class="promotion-text-link" data-copy>Скопировать номера и код</button>
-            </div>
-            <form class="promotion-form promotion-add ym-disable-submit" data-add-form hidden>
-              <div class="promotion-field">
-                <div><label for="second-word" data-second-label>Секретное слово второго канала</label><a data-second-link target="_blank" rel="noopener noreferrer">Открыть канал</a></div>
-                <input id="second-word" class="ym-disable-keys" name="word" autocomplete="off" spellcheck="false" maxlength="80" required>
-              </div>
-              <button class="button promotion-button-secondary" type="submit">Получить второй билет</button>
-            </form>
-          </section>
-          <p class="promotion-feedback" data-form-status role="status" hidden></p>
+          <p class="player-error" role="alert" hidden>Не удалось воспроизвести видео. <a href="../assets/video/new-year-draw.mp4">Открыть MP4</a></p>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="promotion-section promotion-dates" id="dates" aria-labelledby="dates-title">
-      <div class="container">
-        <div class="promotion-dates-heading"><h2 id="dates-title">Сроки акции</h2><p data-countdown hidden></p></div>
-        <dl class="promotion-calendar">
-          <div><dt>Начало регистрации</dt><dd data-date="startsAt">Дата уточняется</dd></div>
-          <div><dt>Окончание регистрации</dt><dd data-date="endsAt">Дата уточняется</dd></div>
-          <div data-draw-date hidden><dt>Розыгрыш</dt><dd data-date="drawAt"></dd></div>
-          <div data-awards-date hidden><dt>Вручение призов</dt><dd data-awards></dd></div>
-        </dl>
-        <p>Итоги опубликуем в официальных каналах Telegram и MAX.</p>
-      </div>
-    </section>
-
-    <section class="promotion-section" id="questions" aria-labelledby="questions-title">
-      <div class="container promotion-faq">
-        <h2 id="questions-title">Частые вопросы</h2>
-        <div class="promotion-accordion">
-          <details><summary>Кто может принять участие?</summary><p>Страхователи от 18 лет с полисом ОСАГО Астро-Волги, оформленным в 2026 году. Для участия нужно проживать в Запорожской области или оформить полис в Запорожской области.</p></details>
-          <details><summary>Участие бесплатное?</summary><p>Да, дополнительной платы за участие нет.</p></details>
-          <details><summary>Нужно подписываться на оба канала?</summary><p>Можно выбрать любой из двух каналов. Один канал даёт один билет, оба — два билета.</p></details>
-          <details><summary>Можно получить второй билет позже?</summary><p>Да. До окончания регистрации откройте <a href="#registration" data-lookup>«Мои билеты»</a>, введите код восстановления и укажите слово из второго канала. На один госномер можно получить максимум два билета, по одному за каждый канал.</p></details>
-          <details><summary>Что делать, если я потерял номер билета?</summary><p>Откройте <a href="#registration" data-lookup>«Мои билеты»</a> и введите код восстановления.</p></details>
-          <details><summary>Как узнать о выигрыше?</summary><p>Мы опубликуем итоги в официальных каналах Telegram и MAX и свяжемся с победителями по контактному телефону.</p></details>
-          <details><summary>Что, если я ещё не оформил ОСАГО?</summary><p>Вы можете оформить полис в Астро-Волге и зарегистрироваться до окончания акции, если выполняете её условия.</p></details>
+      <section class="results-panel results-claim" id="claim" aria-labelledby="claim-title">
+        <div class="results-claim-art" aria-hidden="true"></div>
+        <div class="results-claim-copy">
+          <h2 id="claim-title">Получение <span>призов</span></h2>
+          <p>С победителями розыгрыша уже связались по телефону и подробно объяснили порядок получения призов.</p>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <section class="results-panel results-social" id="channels" aria-labelledby="channels-title">
+        <div>
+          <h2 id="channels-title">Следите за новостями Астро-Волги!</h2>
+          <p>Подписывайтесь на наши официальные каналы, чтобы узнавать о новых акциях, предложениях и розыгрышах.</p>
+          <div class="results-social-links">
+            <a class="button results-social-telegram" data-channel="telegram" href="https://t.me/astro_volga_zo" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 3.4 18.6 20c-.2 1.2-.9 1.5-1.9.9l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-8c.4-.3-.1-.5-.6-.2L6.4 14 1.7 12.5c-1-.3-1-1 .2-1.5l18.3-7c.9-.3 1.7.2 1.5 1.4Z"/></svg>
+              Подписаться в Telegram
+            </a>
+            <a class="button results-social-max" data-channel="max" href="https://max.ru/channel_astrovolga_zo" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 720 720" aria-hidden="true"><path fill-rule="evenodd" d="M350.4 9.6C141.8 20.5 4.1 184.1 12.8 390.4c3.8 90.3 40.1 168 48.7 253.7 2.2 22.2-4.2 49.6 21.4 59.3 31.5 11.9 79.8-8.1 106.2-26.4 9-6.1 17.6-13.2 24.2-22 27.3 18.1 53.2 35.6 85.7 43.4 143.1 34.3 299.9-44.2 369.6-170.3C799.6 291.2 622.5-4.6 350.4 9.6ZM269.4 504c-11.3 8.8-22.2 20.8-34.7 27.7-18.1 9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9 16.8-72.5 72.9-136.3 150-143.1 78-6.9 150.4 32.7 183.1 104.2 72.4 159.1-112.9 316.2-256.4 218.6Z"/></svg>
+              Подписаться в MAX
+            </a>
+          </div>
+        </div>
+        <img class="results-social-art" src="../assets/images/new-year-gifts.webp" width="960" height="960" loading="lazy" alt="">
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -237,22 +203,13 @@
         <div><strong>АО «СК „Астро-Волга“»</strong><p>Юридический адрес: Российская Федерация, г. Самара,<br>ул. Арцыбушевская, д. 167.</p></div>
         <div><strong>Лицензии ЦБ РФ</strong><p>СЛ № 2619, СИ № 2619, ОС № 2619-03,<br>выданы 22.01.2018 г.</p></div>
         <div class="footer-links">
-          <a data-legal="rulesUrl" hidden>Правила акции</a>
-          <a data-legal="consentUrl" hidden>Согласие на обработку персональных данных</a>
-          <a data-legal="privacyUrl" href="https://astrovolga.ru/upload/medialibrary/86b/bzomnwfohjp5w7qe4ob6o2xubyf0gc7t.pdf" target="_blank" rel="noopener">Политика обработки персональных данных</a>
+          <a href="rules-v1.html">Правила акции</a>
+          <a href="consent-v1.html">Согласие на обработку персональных данных</a>
+          <a href="https://astrovolga.ru/upload/medialibrary/86b/bzomnwfohjp5w7qe4ob6o2xubyf0gc7t.pdf" target="_blank" rel="noopener">Политика обработки персональных данных</a>
         </div>
       </div>
       <div class="footer-bottom"><span>© 2026 · АО «СК „Астро-Волга“»</span><span>Запорожская область</span></div>
     </div>
   </footer>
-
-  <div class="promotion-sticky" data-sticky hidden><a class="button button-primary" href="#registration" data-join>Участвовать в розыгрыше</a></div>
-
-  <dialog class="promotion-dialog" data-ineligible aria-labelledby="promotion-dialog-title">
-    <form method="dialog"><button type="submit" class="promotion-dialog-close" aria-label="Закрыть">×</button></form>
-    <h2 id="promotion-dialog-title">Оформите ОСАГО и возвращайтесь</h2>
-    <p>Участвовать могут клиенты с полисом ОСАГО Астро-Волги, оформленным в 2026 году. Если вы ещё не оформили полис, успейте сделать это до конца регистрации.</p>
-    <a class="button button-primary" data-osago href="../index.html#cities" target="_blank" rel="noopener noreferrer">Оформить ОСАГО</a>
-  </dialog>
 </body>
 </html>
